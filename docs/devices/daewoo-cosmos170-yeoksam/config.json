@@ -1,0 +1,7 @@
+{
+  "columns": 4,
+  "dock_apps": ["com.mediatek.wwtv.tvcenter"],
+  "fill_dock": true,
+  "hidden_apps": ["com.mitv.gallery"],
+  "live_tv_package": "com.mediatek.wwtv.tvcenter"
+}

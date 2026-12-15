@@ -1,0 +1,6 @@
+{
+  "tv": "Daewoo (Vestel Cosmos170, yeoksam, Alp)",
+  "os": "Android TV 11",
+  "brand": "Daewoo",
+  "notes": "Build RTOC.251019.001, m7322, API 30. Single-session reboot checks covered Home, package persistence and Android phone remote reconnection. Retail model unconfirmed."
+}

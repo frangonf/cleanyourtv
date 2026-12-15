@@ -1,0 +1,31 @@
+# Daewoo (Vestel Cosmos170 / yeoksam / Alp), Android TV 11, RTOC.251019.001
+# Single session. Changes persisted across restarts and CleanYourTV handled Home.
+# The TV picked a different saved Wi-Fi network on one boot. Check connectivity.
+# Review README.md first. All candidates start commented out. Copy only reviewed
+# entries into a private list, one package per line, removing the leading "# ".
+# Apply: TV_HOST=<tv ip> tools/disable.sh "$LIST"
+# Undo:  TV_HOST=<tv ip> tools/restore.sh "$LIST"
+# Keep each distinct batch at its original path for recovery.
+#
+# The installer handles stock Home (com.google.android.tvlauncher) separately.
+# Protect Live TV / HDMI (com.mediatek.wwtv.tvcenter), the input and tuner
+# services, the key controller, firmware updates and Android TV Remote Service.
+
+# Reporting and feedback
+# com.vestel.vestelreporter                     # Vendor diagnostics uploader
+# com.google.android.feedback                   # Google feedback submission
+
+# Retail and setup defaults
+# fusion.android.tv.demo                        # Shop display loop
+# android.autoinstalls.config.vestel.cosmos      # Partner installation defaults during setup
+# com.google.android.leanbacklauncher.partnercustomizer  # Stock Home partner content
+
+# Optional utilities and account features
+# com.vestel.tv.speedup                         # Vendor cleanup utility
+# com.vestel.tv.eib                             # On-screen manual
+# com.google.android.syncadapters.calendar      # Calendar sync adapter, separate from the provider
+# com.mediatek.tv.freeviewplay                  # UK catch-up integration, check regional TV use first
+
+# Test each separately
+# com.google.android.tvrecommendations          # Stock recommendations and notification panel
+# com.google.android.partnersetup               # Activation and first-use attribution receiver
